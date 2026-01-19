@@ -16,15 +16,13 @@ This tool uses data from our own curated database as well as several external so
 
 There are several ways to contribute to this project, either by adding new journals or editing, this requires a Google account and no coding skills.
 
-
-**Add new journals**
+**Add new journals:**
 
 Add a new journal to the database by filling out the form below. The journal will be reviewed and added to the database:
 https://docs.google.com/forms/d/e/1FAIpQLSfTWQ8PaFCL_zabYwUidZZlh8GR_SZJ1rWaQfZWX3ZS98pm3g/viewform
 The scimago rank and quartile will be added automatically based on the journal name.
 
-
-**Edit existing data**
+**Edit existing data:**
 
 Edit the database directly in suggestion mode. The changes will be reviewed and merged by the maintainers:
 https://docs.google.com/spreadsheets/d/1PRXViyQlo5ZMjpCJ_XpcHfsnZEJmmdCiXjnkazMyua8/edit?resourcekey=&gid=1775942038#gid=1775942038
