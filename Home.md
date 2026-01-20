@@ -1,6 +1,4 @@
-*Where to Publish?* helps researchers identify suitable journals for their publications, make informed decisions about reviewing or editing, and discover sustainable alternatives to the dominant for-profit publishing system.
-
-**🔗 Website**: [wheretopublish.github.io](https://wheretopublish.github.io/)
+## Documentation for *Where to Publish?* 
 
 | Wiki page | Description |
 |------|-------------|
@@ -10,7 +8,7 @@
 | [Contributing](4.-Contributing) | How to add journals, edit data, report issues, or contribute code |
 
 **🔗 Quick Links**
-
+- [wheretopublish.github.io](https://wheretopublish.github.io/)
 - [View/Edit Database](https://docs.google.com/spreadsheets/d/1PRXViyQlo5ZMjpCJ_XpcHfsnZEJmmdCiXjnkazMyua8/edit?gid=1775942038)
 - [Add a New Journal](https://docs.google.com/forms/d/e/1FAIpQLSfTWQ8PaFCL_zabYwUidZZlh8GR_SZJ1rWaQfZWX3ZS98pm3g/viewform)
 - [Report an Issue](https://github.com/WhereToPublish/WhereToPublish.github.io/issues)
