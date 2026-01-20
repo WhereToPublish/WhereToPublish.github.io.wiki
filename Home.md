@@ -4,10 +4,10 @@
 
 | Wiki page | Description |
 |------|-------------|
-| [About the Project](1-About) | Goals, motivations, why biology, and journal inclusion criteria |
-| [Using the Website](2-Using-the-Website) | How to filter journals, field categories, and column definitions |
-| [The Data](3-Data) | Data sources, processing pipeline, and update frequency |
-| [Contributing](4-Contributing) | How to add journals, edit data, report issues, or contribute code |
+| [About the Project](1.-About) | Goals, motivations, why biology, and journal inclusion criteria |
+| [Using the Website](2.-Using-the-Website) | How to filter journals, field categories, and column definitions |
+| [The Data](3.-Data) | Data sources, processing pipeline, and update frequency |
+| [Contributing](4.-Contributing) | How to add journals, edit data, report issues, or contribute code |
 
 **🔗 Quick Links**
 
