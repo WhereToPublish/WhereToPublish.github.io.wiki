@@ -9,6 +9,6 @@
 
 **🔗 Quick Links**
 - [wheretopublish.github.io](https://wheretopublish.github.io/)
-- [View/Edit Database](https://docs.google.com/spreadsheets/d/1PRXViyQlo5ZMjpCJ_XpcHfsnZEJmmdCiXjnkazMyua8/edit?gid=1775942038)
+- [View/Edit Database](https://docs.google.com/spreadsheets/d/1PRXViyQlo5ZMjpCJ_XpcHfsnZEJmmdCiXjnkazMyua8/edit?gid=897920130#gid=897920130)
 - [Add a New Journal](https://docs.google.com/forms/d/e/1FAIpQLSfTWQ8PaFCL_zabYwUidZZlh8GR_SZJ1rWaQfZWX3ZS98pm3g/viewform)
 - [Report an Issue](https://github.com/WhereToPublish/WhereToPublish.github.io/issues)
