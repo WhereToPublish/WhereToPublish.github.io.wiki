@@ -1,5 +1,9 @@
 ## Documentation for *Where to Publish?* 
 
+There is a growing consensus in academia that the current scientific publishing system needs to change. Where to Publish? is a database of Biology journals created to highlight non-profit, open access, and society-based journals that represent a real and more sustainable alternative. This database aims to help researchers choose where to send their work and for whom they are willing to review or act as editors. Change is possible and alternatives exist. Let’s make it happen!
+
+The Where To Publish wiki is structured as follows:
+
 | Wiki page | Description |
 |------|-------------|
 | [About the Project](1.-About) | Goals, motivations and journal inclusion criteria |
