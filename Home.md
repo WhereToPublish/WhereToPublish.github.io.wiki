@@ -2,7 +2,10 @@
 
 There is a growing consensus in academia that the current scientific publishing system needs to change. [Where to Publish?](https://wheretopublish.github.io/) is a database of Biology journals created to highlight non-profit, open access, and society-based journals that represent a real and more sustainable alternative. This database aims to help researchers choose where to send their work and for whom they are willing to review or act as editors. Change is possible and alternatives exist. Let’s make it happen!
 
-The Where To Publish wiki is structured as follows:
+If you want to contribute to improve/fix the website and/or the database of journals, please refer to the [Contributing page of the Where To Publish wiki](https://github.com/WhereToPublish/WhereToPublish.github.io/wiki/4.-Contributing).
+
+
+To help you navigate, here is a quick description of the Where To Publish wiki:
 
 | Wiki page | Description |
 |------|-------------|
@@ -10,8 +13,6 @@ The Where To Publish wiki is structured as follows:
 | [Using the Website](2.-Using-the-Website) | Column definitions and how to filter journals |
 | [The Data](3.-Data) | Data sources, processing pipeline, and update frequency |
 | [Contributing](4.-Contributing) | How to add journals, edit data, report issues, or contribute code |
-
-If you want to contribute to improve/fix the website and/or the database of journals, please refer to the [Contributing page of the Where To Publish wiki](https://github.com/WhereToPublish/WhereToPublish.github.io/wiki/4.-Contributing).
 
 **🔗 Quick Links**
 - [Where To Publish website](https://wheretopublish.github.io/)
