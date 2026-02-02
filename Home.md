@@ -14,7 +14,7 @@ The Where To Publish wiki is structured as follows:
 If you want to contribute to improve/fix the website and/or the database of journals, please refer to the [Contributing page of the Where To Publish wiki](https://github.com/WhereToPublish/WhereToPublish.github.io/wiki/4.-Contributing).
 
 **🔗 Quick Links**
-- [wheretopublish.github.io](https://wheretopublish.github.io/)
-- [View/Edit Database](https://docs.google.com/spreadsheets/d/1PRXViyQlo5ZMjpCJ_XpcHfsnZEJmmdCiXjnkazMyua8/edit?gid=897920130#gid=897920130)
-- [Add a New Journal](https://docs.google.com/forms/d/e/1FAIpQLSfTWQ8PaFCL_zabYwUidZZlh8GR_SZJ1rWaQfZWX3ZS98pm3g/viewform)
-- [Report an Issue](https://github.com/WhereToPublish/WhereToPublish.github.io/issues)
+- [Where To Publish website](https://wheretopublish.github.io/)
+- [Where To Publish Database (to view/edit)](https://docs.google.com/spreadsheets/d/1PRXViyQlo5ZMjpCJ_XpcHfsnZEJmmdCiXjnkazMyua8/edit?gid=897920130#gid=897920130)
+- [Link to add a New Journal in the database](https://docs.google.com/forms/d/e/1FAIpQLSfTWQ8PaFCL_zabYwUidZZlh8GR_SZJ1rWaQfZWX3ZS98pm3g/viewform)
+- [Link to report an Issue](https://github.com/WhereToPublish/WhereToPublish.github.io/issues)
