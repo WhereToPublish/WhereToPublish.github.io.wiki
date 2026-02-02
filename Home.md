@@ -6,7 +6,7 @@ There is a growing consensus in academia that the current scientific publishing 
 If you want to contribute to improve/fix the website and/or the database of journals, please refer to the [Contributing page of the wiki](https://github.com/WhereToPublish/WhereToPublish.github.io/wiki/4.-Contributing).
 
 
-To help you navigate, here is a quick description of the Where To Publish wiki:
+To help you navigate, here is a quick description of the wiki:
 
 | Wiki page | Description |
 |------|-------------|
