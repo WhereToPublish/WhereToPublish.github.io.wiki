@@ -11,7 +11,7 @@ To help you navigate, here is a quick description of the Where To Publish wiki:
 |------|-------------|
 | [About the Project](1.-About) | Goals, motivations and journal inclusion criteria |
 | [Using the Website](2.-Using-the-Website) | Column definitions and how to filter journals |
-| [The Data](3.-Data) | Data sources, processing pipeline, and update frequency |
+| [The Data](3.-Data) | Data sources and processing pipeline |
 | [Contributing](4.-Contributing) | How to add journals, edit data, report issues, or contribute code |
 
 **🔗 Quick Links**
