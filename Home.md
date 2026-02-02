@@ -16,5 +16,5 @@ If you want to contribute to improve/fix the website and/or the database of jour
 **🔗 Quick Links**
 - [Where To Publish website](https://wheretopublish.github.io/)
 - [Where To Publish Database (to view/edit)](https://docs.google.com/spreadsheets/d/1PRXViyQlo5ZMjpCJ_XpcHfsnZEJmmdCiXjnkazMyua8/edit?gid=897920130#gid=897920130)
-- [Link to add a New Journal in the database](https://docs.google.com/forms/d/e/1FAIpQLSfTWQ8PaFCL_zabYwUidZZlh8GR_SZJ1rWaQfZWX3ZS98pm3g/viewform)
-- [Link to report an Issue](https://github.com/WhereToPublish/WhereToPublish.github.io/issues)
+- [Add a New Journal in the database](https://docs.google.com/forms/d/e/1FAIpQLSfTWQ8PaFCL_zabYwUidZZlh8GR_SZJ1rWaQfZWX3ZS98pm3g/viewform)
+- [Report an Issue](https://github.com/WhereToPublish/WhereToPublish.github.io/issues)
