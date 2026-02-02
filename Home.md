@@ -1,6 +1,7 @@
 ## Documentation for *Where to Publish?* 
 
-There is a growing consensus in academia that the current scientific publishing system needs to change. [**Where to Publish?**](https://wheretopublish.github.io/) is a database of Biology journals created to highlight non-profit, open access, and society-based journals that represent a real and more sustainable alternative. This database aims to help researchers choose where to send their work and for whom they are willing to review or act as editors. Change is possible and alternatives exist. **Let’s make it happen!**
+There is a growing consensus in academia that the current scientific publishing system needs to change.
+[**Where to Publish?**](https://wheretopublish.github.io/) is a database of Biology journals created to highlight non-profit, open access, and society-based journals that represent a real and more sustainable alternative. This database aims to help researchers choose where to send their work and for whom they are willing to review or act as editors. Change is possible and alternatives exist. **Let’s make it happen!**
 
 If you want to contribute to improve/fix the website and/or the database of journals, please refer to the [Contributing page of the wiki](https://github.com/WhereToPublish/WhereToPublish.github.io/wiki/4.-Contributing).
 
